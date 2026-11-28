@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latihan CSS Position - WPU</title>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+    body {
+    font-family: 'Inter', sans-serif;
+    padding: 50px;
+    background-color: #f0f2f5;
+    color: #333;
+    }
+
+    h1 {
+    margin-bottom: 20px;
+    }
+
+    h2 {
+    margin-top: 40px;
+    margin-bottom: 10px;
+    color: #555;
+    }
+
+    p {
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    font-style: italic;
+    }
+
+    .box {
+    width: 100px;
+    height: 100px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    line-height: 100px;
+    }
+
+    .satu {
+    background-color: #BADA55;
+    }
+
+    .dua {
+    background-color: #9b59b6;
+    }
+
+    .tiga {
+    background-color: #f1c40f;
+    }
+
+    .container {
+    border: 8px solid #34495e;
+    width: 324px;
+    height: 324px;
+    margin: 20px auto;
+    position: relative;
+    }
+
+    .try-relative {
+    position: relative;
+    top: 20px;
+    left: 20px;
+    }
+
+    .try-absolute {
+    position: absolute;
+    top: 80px;
+    left: 0px;
+    }
+
+.try-absolute-2 {
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    border-radius: 50%;     
+}
+    
+.try-fixed {
+    /* Misal buat bagian atas Home, Marketplace dll */
+    position: fixed;
+    width: inherit;
+    height: 50px;
+    left: 0;
+    top: 0;
+    right: 0;
+    top: 0;
+
+
+    /* MISAL BUAT TOMBOL CHAT 
+    bottom: 100px;
+    right: 100px;
+    border-radius: 50%;  */
+}
+
+.topbar {
+    width: inherit;
+    height: 50px;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+}
+
+.try-sticky {
+    position: sticky;
+    top: 100px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Eksperimen CSS Position</h1>
+
+<h2>1. Position: Static (Normal Flow)</h2>
+<div class="box satu">1</div>
+<div class="box dua try-fixed topbar">2</div>
+<div class="box tiga">3</div>
+
+
+<h2>2. Position: Relative</h2>
+<div class="box satu try-relative">1</div>
+<div class="box dua">2</div>
+<div class="box tiga">3</div>
+
+<h2>3. Position: Absolute (Relatif ke Body)</h2>
+<div class="box satu">1</div>
+<div class="box dua try-absolute">2</div>
+<div class="box tiga">3</div>
+
+<h2>4. Position: Absolute (Relatif ke Parent)</h2>
+<div class="container">
+    <div class="box satu">1</div>
+    <div class="box dua try-absolute-2">X</div>
+    <div class="box tiga">3</div>
+</div>
+
+</body>
+
+</html>
